@@ -1,66 +1,66 @@
 {
-  "fetchedAt": "2026-12-05T23:17:29.445Z",
-  "sourceUpdatedAt": "2026-12-05T15:17:29-07:00",
+  "fetchedAt": "2026-12-06T04:03:31.039Z",
+  "sourceUpdatedAt": "Sun, 6 Dec 2026 04:03:30 +0000",
   "songs": [
-    {
-      "id": "6834199103",
-      "title": "エバーグリーン",
-      "artist": "Official髭男dism",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/67/47/eb674797-06be-54cd-76d4-1221575c54be/29859.jpg/170x170bb.png"
-    },
-    {
-      "id": "6826982162",
-      "title": "Dance on Christmas",
-      "artist": "BE:FIRST",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/72/ab/aa/72abaa2c-1ef2-5e2b-5c3c-ca9131553f22/ANTCD-A0000021359.jpg/170x170bb.png"
-    },
-    {
-      "id": "6841269754",
-      "title": "Love is Blind (feat. Jung Kook)",
-      "artist": "CODE KUNST",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/7d/f8/5b7df8d8-091e-748c-f992-5994f9650738/FrontCoverImage_1.jpg/170x170bb.png"
-    },
-    {
-      "id": "6831421656",
-      "title": "神々の襷(たすき)",
-      "artist": "桑田佳祐",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/56/6e/37/566e3730-d880-2bae-d864-4376a619dc49/VEATP-46105.jpg/170x170bb.png"
-    },
-    {
-      "id": "6838556084",
-      "title": "告白",
-      "artist": "Ayumu Imazu",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/24/76/22247616-49b5-c49f-8c63-0a1b47250044/26UM1IM46614.rgb.jpg/170x170bb.png"
-    },
     {
       "id": "6782749979",
       "title": "Yes! 東京 (feat. SUPER★DRAGON, Sakurashimeji, ONE N' ONLY, BUDDiiS, ICEx & Lienel)",
       "artist": "EBiDAN (恵比寿学園男子部), 超特急, M!LK & 原因は自分にある。",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/db/f8/a4dbf830-ec1e-e5af-723a-2ef5e4dac674/4580789774065.png/170x170bb.png"
-    },
-    {
-      "id": "1894837345",
-      "title": "It's Me",
-      "artist": "ILLIT",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/76/26/cc76262a-dc2e-0746-ed85-070a56d23d40/26UMGIM46377.rgb.jpg/170x170bb.png"
-    },
-    {
-      "id": "1756842162",
-      "title": "Shall we travel?",
-      "artist": "HAMAツアーズ",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d3/62/60/d3626082-5c4d-1eb6-83d0-1bea4fe28ec8/PCTG_00300_A.jpg/170x170bb.png"
-    },
-    {
-      "id": "6802584716",
-      "title": "BiiiG",
-      "artist": "BIGBANG",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4b/f6/a5/4bf6a51c-7fae-5304-a005-56d33b2e2789/ANTCD-A0000020915.jpg/170x170bb.png"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/db/f8/a4dbf830-ec1e-e5af-723a-2ef5e4dac674/4580789774065.png/100x100bb.jpg"
     },
     {
       "id": "6817260751",
       "title": "結び",
       "artist": "Ayumu Imazu",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/54/c5/aa54c5c6-e8e0-a701-6329-2c3a6fa228c2/26UM1IM20018.rgb.jpg/170x170bb.png"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/54/c5/aa54c5c6-e8e0-a701-6329-2c3a6fa228c2/26UM1IM20018.rgb.jpg/100x100bb.jpg"
+    },
+    {
+      "id": "6823102262",
+      "title": "You’re Under Arrest",
+      "artist": "ILLIT",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0f/33/ed/0f33ed9f-628a-e35f-41f2-4af285d9680c/26UM1IM32452.rgb.jpg/100x100bb.jpg"
+    },
+    {
+      "id": "1894837345",
+      "title": "It's Me",
+      "artist": "ILLIT",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/76/26/cc76262a-dc2e-0746-ed85-070a56d23d40/26UMGIM46377.rgb.jpg/100x100bb.jpg"
+    },
+    {
+      "id": "1706829387",
+      "title": "しわあわせ",
+      "artist": "Vaundy",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/26/7f/ca/267fca78-32f8-1504-95fe-d74245126abe/197189907456.jpg/100x100bb.jpg"
+    },
+    {
+      "id": "1846753946",
+      "title": "好きすぎて滅!",
+      "artist": "M!LK",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/f9/1b/d4f91bfd-6176-4733-113f-b72f6095d5df/VEATP-44481.jpg/100x100bb.jpg"
+    },
+    {
+      "id": "6803148739",
+      "title": "ありふれた世界の果てに (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk)",
+      "artist": "YAO",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fa/d5/a6/fad5a6d5-60b1-4ba3-3da9-be47bb3b7d68/4550759798070_cover.jpg/100x100bb.jpg"
+    },
+    {
+      "id": "1739088799",
+      "title": "ライラック",
+      "artist": "Mrs. GREEN APPLE",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/3b/b2/4c3bb247-3be8-0c57-aa9a-7f1775a7b7a8/24UMGIM32931.rgb.jpg/100x100bb.jpg"
+    },
+    {
+      "id": "6788211810",
+      "title": "Brand New",
+      "artist": "Mrs. GREEN APPLE",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/a0/b6/41a0b6b9-a720-25e5-fc69-7e9c3ca1296e/26UMGIM73217.rgb.jpg/100x100bb.jpg"
+    },
+    {
+      "id": "6838556084",
+      "title": "告白",
+      "artist": "Ayumu Imazu",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/24/76/22247616-49b5-c49f-8c63-0a1b47250044/26UM1IM46614.rgb.jpg/100x100bb.jpg"
     }
   ],
   "error": false
