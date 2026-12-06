@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-06T13:18:33.426Z",
-  "sourceUpdatedAt": "Sun, 6 Dec 2026 13:18:33 +0000",
+  "fetchedAt": "2026-12-06T21:23:12.058Z",
+  "sourceUpdatedAt": "Sun, 6 Dec 2026 21:23:12 +0000",
   "songs": [
     {
       "id": "6782749979",
@@ -39,16 +39,16 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/f9/1b/d4f91bfd-6176-4733-113f-b72f6095d5df/VEATP-44481.jpg/100x100bb.jpg"
     },
     {
-      "id": "6803148739",
-      "title": "ありふれた世界の果てに (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk)",
-      "artist": "YAO",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fa/d5/a6/fad5a6d5-60b1-4ba3-3da9-be47bb3b7d68/4550759798070_cover.jpg/100x100bb.jpg"
-    },
-    {
       "id": "6838556084",
       "title": "告白",
       "artist": "Ayumu Imazu",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/24/76/22247616-49b5-c49f-8c63-0a1b47250044/26UM1IM46614.rgb.jpg/100x100bb.jpg"
+    },
+    {
+      "id": "6803148739",
+      "title": "ありふれた世界の果てに (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk)",
+      "artist": "YAO",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fa/d5/a6/fad5a6d5-60b1-4ba3-3da9-be47bb3b7d68/4550759798070_cover.jpg/100x100bb.jpg"
     },
     {
       "id": "1739088799",
