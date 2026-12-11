@@ -1,12 +1,18 @@
 {
-  "fetchedAt": "2026-12-10T18:58:57.294Z",
-  "sourceUpdatedAt": "2026-12-10T10:58:57-07:00",
+  "fetchedAt": "2026-12-11T09:40:04.457Z",
+  "sourceUpdatedAt": "2026-12-11T01:40:04-07:00",
   "songs": [
     {
       "id": "6843991874",
       "title": "バディーズ",
       "artist": "SixTONES",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/92/c5/81/92c58126-b644-169b-785a-d4a2bae4e898/4547366872187.jpg/170x170bb.png"
+    },
+    {
+      "id": "6839053894",
+      "title": "Dreaming Night (2026 ver.)",
+      "artist": "JO1",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f9/0b/4b/f90b4be8-ff4d-a245-839b-9b2228107147/4582109079706.jpg/170x170bb.png"
     },
     {
       "id": "6827435119",
@@ -33,34 +39,28 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/67/47/eb674797-06be-54cd-76d4-1221575c54be/29859.jpg/170x170bb.png"
     },
     {
-      "id": "6840851287",
-      "title": "時が止まった日",
-      "artist": "SEKAI NO OWARI & 幾田りら",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/76/5b/50765b1a-2589-dc10-b6cb-c6076698a18f/26UM1IM48551.rgb.jpg/170x170bb.png"
-    },
-    {
       "id": "6813022243",
       "title": "DEMON'S SHOT",
       "artist": "Aiobahn +81 & DEMONDICE",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/20/a5/ab/20a5ab13-7ae3-4e34-aa40-5eb6e9c421c5/ANTCD-A0000021126.jpg/170x170bb.png"
     },
     {
+      "id": "6839445469",
+      "title": "好きすぎて滅!(X'mas Remix)",
+      "artist": "M!LK",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/af/9d/79/af9d7978-ac12-8365-fd51-766b384ae4b6/VEATP-46133.jpg/170x170bb.png"
+    },
+    {
+      "id": "6840851287",
+      "title": "時が止まった日",
+      "artist": "SEKAI NO OWARI & 幾田りら",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/76/5b/50765b1a-2589-dc10-b6cb-c6076698a18f/26UM1IM48551.rgb.jpg/170x170bb.png"
+    },
+    {
       "id": "6823102262",
       "title": "You’re Under Arrest",
       "artist": "ILLIT",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0f/33/ed/0f33ed9f-628a-e35f-41f2-4af285d9680c/26UM1IM32452.rgb.jpg/170x170bb.png"
-    },
-    {
-      "id": "6817260751",
-      "title": "結び",
-      "artist": "Ayumu Imazu",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/54/c5/aa54c5c6-e8e0-a701-6329-2c3a6fa228c2/26UM1IM20018.rgb.jpg/170x170bb.png"
-    },
-    {
-      "id": "6836240945",
-      "title": "DA! DA! DAME!!",
-      "artist": "A.B.C-Z",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/0c/ee/060cee83-f082-e178-9252-e9d852f7308a/29935.jpg/170x170bb.png"
     }
   ],
   "error": false
