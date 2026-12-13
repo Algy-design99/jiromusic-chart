@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-12T17:58:10.129Z",
-  "sourceUpdatedAt": "2026-12-12T09:58:09-07:00",
+  "fetchedAt": "2026-12-13T07:29:21.071Z",
+  "sourceUpdatedAt": "2026-12-12T23:29:20-07:00",
   "songs": [
     {
       "id": "6843991874",
@@ -15,12 +15,6 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/db/f8/a4dbf830-ec1e-e5af-723a-2ef5e4dac674/4580789774065.png/170x170bb.png"
     },
     {
-      "id": "6839053894",
-      "title": "Dreaming Night (2026 ver.)",
-      "artist": "JO1",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f9/0b/4b/f90b4be8-ff4d-a245-839b-9b2228107147/4582109079706.jpg/170x170bb.png"
-    },
-    {
       "id": "6811888323",
       "title": "うららか",
       "artist": "Da-iCE",
@@ -33,24 +27,6 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/67/47/eb674797-06be-54cd-76d4-1221575c54be/29859.jpg/170x170bb.png"
     },
     {
-      "id": "6827435119",
-      "title": "だって僕は",
-      "artist": "星街すいせい",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1f/20/e4/1f20e485-6379-9c9b-085a-8270063b911e/4547366864588.jpg/170x170bb.png"
-    },
-    {
-      "id": "6817260751",
-      "title": "結び",
-      "artist": "Ayumu Imazu",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/54/c5/aa54c5c6-e8e0-a701-6329-2c3a6fa228c2/26UM1IM20018.rgb.jpg/170x170bb.png"
-    },
-    {
-      "id": "6840851287",
-      "title": "時が止まった日",
-      "artist": "SEKAI NO OWARI & 幾田りら",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/76/5b/50765b1a-2589-dc10-b6cb-c6076698a18f/26UM1IM48551.rgb.jpg/170x170bb.png"
-    },
-    {
       "id": "6823102262",
       "title": "You’re Under Arrest",
       "artist": "ILLIT",
@@ -61,6 +37,30 @@
       "title": "It's Me",
       "artist": "ILLIT",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/76/26/cc76262a-dc2e-0746-ed85-070a56d23d40/26UMGIM46377.rgb.jpg/170x170bb.png"
+    },
+    {
+      "id": "6831421656",
+      "title": "神々の襷(たすき)",
+      "artist": "桑田佳祐",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/56/6e/37/566e3730-d880-2bae-d864-4376a619dc49/VEATP-46105.jpg/170x170bb.png"
+    },
+    {
+      "id": "6802584716",
+      "title": "BiiiG",
+      "artist": "BIGBANG",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4b/f6/a5/4bf6a51c-7fae-5304-a005-56d33b2e2789/ANTCD-A0000020915.jpg/170x170bb.png"
+    },
+    {
+      "id": "6817260751",
+      "title": "結び",
+      "artist": "Ayumu Imazu",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/54/c5/aa54c5c6-e8e0-a701-6329-2c3a6fa228c2/26UM1IM20018.rgb.jpg/170x170bb.png"
+    },
+    {
+      "id": "6839053894",
+      "title": "Dreaming Night (2026 ver.)",
+      "artist": "JO1",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f9/0b/4b/f90b4be8-ff4d-a245-839b-9b2228107147/4582109079706.jpg/170x170bb.png"
     }
   ],
   "error": false
