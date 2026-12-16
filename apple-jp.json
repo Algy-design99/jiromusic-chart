@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-15T08:01:39.535Z",
-  "sourceUpdatedAt": "2026-12-15T00:01:39-07:00",
+  "fetchedAt": "2026-12-16T03:39:53.217Z",
+  "sourceUpdatedAt": "2026-12-15T19:39:53-07:00",
   "songs": [
     {
       "id": "6843905102",
@@ -9,28 +9,16 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/03/89/56038996-1e40-e889-59f4-1a63dadca668/4547366871708.jpg/170x170bb.png"
     },
     {
-      "id": "6839506580",
-      "title": "Afterglow",
-      "artist": "Ryosuke Yamada & JEONGHAN",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d5/07/1f/d5071f11-383d-7e1c-f3d0-d99ba0335c44/4517331102410.jpg/170x170bb.png"
-    },
-    {
       "id": "6802584716",
       "title": "BiiiG",
       "artist": "BIGBANG",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4b/f6/a5/4bf6a51c-7fae-5304-a005-56d33b2e2789/ANTCD-A0000020915.jpg/170x170bb.png"
     },
     {
-      "id": "6841803079",
-      "title": "White Love",
-      "artist": "KO1KEYZ",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0f/1a/62/0f1a621a-3755-4ff4-a49e-8be481e44c9e/26UM1IM48132.rgb.jpg/170x170bb.png"
-    },
-    {
-      "id": "6844467349",
-      "title": "Midnight Magic",
-      "artist": "U-KNOW",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/a8/18/a4a81800-2de5-b3a4-aa65-8cc393907c7c/ANTCD-A0000021658.jpg/170x170bb.png"
+      "id": "6839506580",
+      "title": "Afterglow",
+      "artist": "Ryosuke Yamada & JEONGHAN",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d5/07/1f/d5071f11-383d-7e1c-f3d0-d99ba0335c44/4517331102410.jpg/170x170bb.png"
     },
     {
       "id": "6782749979",
@@ -39,10 +27,16 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/db/f8/a4dbf830-ec1e-e5af-723a-2ef5e4dac674/4580789774065.png/170x170bb.png"
     },
     {
-      "id": "6843991874",
-      "title": "バディーズ",
-      "artist": "SixTONES",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/92/c5/81/92c58126-b644-169b-785a-d4a2bae4e898/4547366872187.jpg/170x170bb.png"
+      "id": "6844467349",
+      "title": "Midnight Magic",
+      "artist": "U-KNOW",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/a8/18/a4a81800-2de5-b3a4-aa65-8cc393907c7c/ANTCD-A0000021658.jpg/170x170bb.png"
+    },
+    {
+      "id": "6841803079",
+      "title": "White Love",
+      "artist": "KO1KEYZ",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0f/1a/62/0f1a621a-3755-4ff4-a49e-8be481e44c9e/26UM1IM48132.rgb.jpg/170x170bb.png"
     },
     {
       "id": "6817260751",
@@ -51,16 +45,22 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/54/c5/aa54c5c6-e8e0-a701-6329-2c3a6fa228c2/26UM1IM20018.rgb.jpg/170x170bb.png"
     },
     {
+      "id": "6813022243",
+      "title": "DEMON'S SHOT",
+      "artist": "Aiobahn +81 & DEMONDICE",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/20/a5/ab/20a5ab13-7ae3-4e34-aa40-5eb6e9c421c5/ANTCD-A0000021126.jpg/170x170bb.png"
+    },
+    {
+      "id": "6841451237",
+      "title": "スノードーム",
+      "artist": "UVERworld",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/17/8a/09/178a092d-cd20-4861-f4ac-24db538d56a9/4547366871722.jpg/170x170bb.png"
+    },
+    {
       "id": "6834199103",
       "title": "エバーグリーン",
       "artist": "Official髭男dism",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/67/47/eb674797-06be-54cd-76d4-1221575c54be/29859.jpg/170x170bb.png"
-    },
-    {
-      "id": "6811888323",
-      "title": "うららか",
-      "artist": "Da-iCE",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/27/1d/99271d70-4bc4-c7f9-5efc-d85d0de3a276/ANTCD-A0000021068.jpg/170x170bb.png"
     }
   ],
   "error": false
